@@ -1,0 +1,16 @@
+- [x] Setup project structure (HTML, CSS, JS folders).
+- [x] Create `index.html` with basic layout (Sidebar, Main Content).
+- [x] Create `css/style.css` with the complete color palette and glassmorphism utilities.
+- [x] Implement a simple client-side router in `js/app.js`.
+- [x] Create the 8 pages as JavaScript modules/functions that render HTML.
+  - [x] Hero Landing
+  - [x] About the Ecosystem
+  - [x] The Secure Vault (Auth)
+  - [x] Live Command Center (Dashboard)
+  - [x] Inventory Manager
+  - [x] AI Chef (Recipe Curator)
+  - [x] Nutri-Log & Health Tracker
+  - [x] Weekly Intelligence Report
+- [x] Implement mocked API responses for AI features.
+- [x] Integrate Chart.js for the data visualization.
+- [x] Verify using Python HTTP server.
